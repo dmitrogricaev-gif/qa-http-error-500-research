@@ -19,4 +19,4 @@
 
 ## Контакти
 
-[Дмитро Грицань](https://github.com/dmitrogricaev-gif)
+[Дмитро Грицаєв](https://github.com/dmitrogricaev-gif)
